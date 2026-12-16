@@ -1,7 +1,7 @@
 {
   "chicken_eggs" : 13,
-  "open" : true,
   "goose_eggs" : 0,
   "date" : "Dec-15",
-  "text" : "Testing"
+  "open" : true,
+  "text" : "Testing Roost"
 }
