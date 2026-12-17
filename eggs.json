@@ -1,7 +1,7 @@
 {
-  "date" : "Dec-16",
-  "open" : false,
+  "date" : "Dec-17",
   "text" : "Closed Thursday 12/17.",
-  "chicken_eggs" : 18,
-  "goose_eggs" : 0
+  "goose_eggs" : 0,
+  "chicken_eggs" : 10,
+  "open" : false
 }
