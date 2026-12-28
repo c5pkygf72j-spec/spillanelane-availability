@@ -1,7 +1,7 @@
 {
-  "text" : "🎄Reopening 12/28. Merry Christmas!",
-  "date" : "Dec-23",
-  "goose_eggs" : 0,
+  "date" : "Dec-28",
+  "chicken_eggs" : 33,
   "open" : false,
-  "chicken_eggs" : 13
+  "text" : "Availability Dec-28: 2 1/2 dz eggs",
+  "goose_eggs" : 0
 }
