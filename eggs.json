@@ -1,7 +1,7 @@
 {
-  "chicken_eggs" : 17,
-  "goose_eggs" : 0,
   "date" : "Jan-01",
-  "text" : "Availability Jan-01: 1 dz eggs",
-  "open" : true
+  "text" : "Availability Jan-01: 1 1/2 dz eggs",
+  "open" : false,
+  "chicken_eggs" : 22,
+  "goose_eggs" : 0
 }
