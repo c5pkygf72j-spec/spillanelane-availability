@@ -1,0 +1,260 @@
+{
+  "birds" : [
+    {
+      "breed" : "Toulouse",
+      "id" : "bmv7eazcuh6v",
+      "name" : "Lucy",
+      "photo" : "flock/bmv7eazcuh6v-cb9abf212323.jpg",
+      "since" : "2024-04",
+      "type" : "Goose"
+    },
+    {
+      "breed" : "Mix",
+      "id" : "bmv7ecgc8bb8",
+      "name" : "Rooster",
+      "photo" : "flock/bmv7ecgc8bb8-3b62667f2e2a.jpg",
+      "since" : "2024-08",
+      "type" : "Rooster"
+    },
+    {
+      "breed" : "Embden",
+      "id" : "bmv7eezyrpip",
+      "name" : "Emmy",
+      "photo" : "flock/bmv7eezyrpip-dae0fe8e5fba.jpg",
+      "since" : "2024-04",
+      "type" : "Goose"
+    },
+    {
+      "breed" : "Wheaten Maran",
+      "eggColor" : "Dark brown",
+      "id" : "bmv7esw3kwwa",
+      "name" : "Matilda",
+      "photo" : "flock/bmv7esw3kwwa-14d4beade498.jpg",
+      "since" : "2024-08",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Splash Ameraucana",
+      "eggColor" : "Blue",
+      "id" : "bmv8m6uqtauq",
+      "name" : "Unnamed",
+      "photo" : "flock/bmv8m6uqtauq-d5a6495f6e23.jpg",
+      "since" : "2024-08",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Golden Cuckoo Maran",
+      "eggColor" : "Dark brown",
+      "id" : "bmv8mi74vl73",
+      "name" : "Hazel",
+      "photo" : "flock/bmv8mi74vl73-344072e6451b.jpg",
+      "since" : "2024-08",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Steele Egger",
+      "eggColor" : "Blue",
+      "id" : "bmv8mjwfp2bp",
+      "name" : "RoadRunner",
+      "photo" : "flock/bmv8mjwfp2bp-d9485d7dc297.jpg",
+      "since" : "2024-08",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Mix",
+      "eggColor" : "Light brown",
+      "id" : "bmv8mllctrrh",
+      "name" : "Unnamed",
+      "photo" : "flock/bmv8mllctrrh-77d058b17d35.jpg",
+      "since" : "2024-08",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Silkie Bantam",
+      "eggColor" : "White",
+      "id" : "bmv8n62gd3dm",
+      "name" : "Unnamed",
+      "photo" : "flock/bmv8n62gd3dm-fe56119c1bf2.jpg",
+      "since" : "2023-05",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Cream Legbar",
+      "eggColor" : "Blue",
+      "id" : "bmv8nbanuqgh",
+      "name" : "Unnamed",
+      "photo" : "flock/bmv8nbanuqgh-1b43118014e2.jpg",
+      "since" : "2024-08",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Black Copper Maran",
+      "eggColor" : "Dark brown",
+      "id" : "bmv8no66ckxo",
+      "name" : "Unnamed",
+      "photo" : "flock/bmv8no66ckxo-2316ff2138fa.jpg",
+      "since" : "2024-08",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Black Copper Maran",
+      "eggColor" : "Dark brown",
+      "id" : "bmv8ntkmrf1f",
+      "name" : "Unnamed",
+      "photo" : "flock/bmv8ntkmrf1f-dd1e26f69382.jpg",
+      "since" : "2024-07",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Light Brahma",
+      "eggColor" : "Light brown",
+      "id" : "bmv8o4471caz",
+      "name" : "Unnamed",
+      "photo" : "flock/bmv8o4471caz-128b897e2553.jpg",
+      "since" : "2025-06",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Whiting True Green",
+      "eggColor" : "Green",
+      "id" : "bmv8o74gvu4a",
+      "name" : "Unnamed",
+      "photo" : "flock/bmv8o74gvu4a-32e755fdc99b.jpg",
+      "since" : "2025-06",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Buff Orpington",
+      "eggColor" : "Light brown",
+      "id" : "bmv8o93wcmoy",
+      "name" : "Unnamed",
+      "photo" : "flock/bmv8o93wcmoy-7cbaad0e1f40.jpg",
+      "since" : "2025-06",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Buff Orpington",
+      "eggColor" : "Light brown",
+      "id" : "bmva2xp4irfl",
+      "name" : "Unnamed",
+      "photo" : "flock/bmva2xp4irfl-6048ed4c19aa.jpg",
+      "since" : "2025-06",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Buff Orpington",
+      "eggColor" : "Light brown",
+      "id" : "bmva2yznsbof",
+      "name" : "Unnamed",
+      "photo" : "flock/bmva2yznsbof-4abec46d92c8.jpg",
+      "since" : "2025-06",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Welsummer",
+      "eggColor" : "Light brown",
+      "id" : "bmva30h4auvc",
+      "name" : "Unnamed",
+      "photo" : "flock/bmva30h4auvc-72602dcd11c9.jpg",
+      "since" : "2025-06",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Welsummer",
+      "eggColor" : "Light brown",
+      "id" : "bmva3189ia8j",
+      "name" : "Unnamed",
+      "photo" : "flock/bmva3189ia8j-d9cce9b84d1c.jpg",
+      "since" : "2025-06",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Welsummer",
+      "eggColor" : "Light brown",
+      "id" : "bmva32b08r2e",
+      "name" : "Unnamed",
+      "photo" : "flock/bmva32b08r2e-bb204b15675a.jpg",
+      "since" : "2025-06",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Whiting True Green",
+      "eggColor" : "Green",
+      "id" : "bmva3f1iq80n",
+      "name" : "Unnamed",
+      "photo" : "flock/bmva3f1iq80n-b4dd2fc9e365.jpg",
+      "since" : "2025-06",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Whiting True Green",
+      "eggColor" : "Green",
+      "id" : "bmva3frlxhbe",
+      "name" : "Unnamed",
+      "photo" : "flock/bmva3frlxhbe-89af0384602c.jpg",
+      "since" : "2025-06",
+      "type" : "Hen"
+    },
+    {
+      "breed" : "Welsummer",
+      "eggColor" : "Light brown",
+      "id" : "bmva5o4pj2dm",
+      "name" : "Unnamed",
+      "photo" : "flock/bmva5o4pj2dm-d1444c3e280a.jpg",
+      "since" : "2025-06",
+      "type" : "Hen"
+    }
+  ],
+  "updated" : "2027-01-01",
+  "version" : 1,
+  "weeks" : [
+    {
+      "eggs" : 69,
+      "start" : "2026-10-05"
+    },
+    {
+      "eggs" : 59,
+      "start" : "2026-10-12"
+    },
+    {
+      "eggs" : 54,
+      "start" : "2026-10-19"
+    },
+    {
+      "eggs" : 49,
+      "start" : "2026-10-26"
+    },
+    {
+      "eggs" : 42,
+      "start" : "2026-11-02"
+    },
+    {
+      "eggs" : 44,
+      "start" : "2026-11-09"
+    },
+    {
+      "eggs" : 45,
+      "start" : "2026-11-16"
+    },
+    {
+      "eggs" : 45,
+      "start" : "2026-11-23"
+    },
+    {
+      "eggs" : 41,
+      "start" : "2026-11-30"
+    },
+    {
+      "eggs" : 45,
+      "start" : "2026-12-07"
+    },
+    {
+      "eggs" : 35,
+      "start" : "2026-12-14"
+    },
+    {
+      "eggs" : 50,
+      "start" : "2026-12-21"
+    }
+  ]
+}
